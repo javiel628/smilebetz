@@ -1,0 +1,6 @@
+{
+  "name": "BETKENYA",
+  "description": "BETKENYA — Real-time Aviator crash betting platform with Safaricom Daraja M-Pesa Sandbox wallet integration and Admin Prediction Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
